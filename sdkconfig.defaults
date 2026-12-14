@@ -1,0 +1,16 @@
+# WiFi configuration
+CONFIG_ESP_WIFI_PROMISCUOUS=y
+CONFIG_ESP_WIFI_NVS_ENABLED=n
+
+# Increase main task stack size for frame processing
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# Serial output at 115200 baud
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+
+# FreeRTOS tick rate for channel hopping precision
+CONFIG_FREERTOS_HZ=1000
+
+# Disable unused features to save flash
+CONFIG_ESP_HTTP_CLIENT_ENABLE_HTTPS=n
+CONFIG_LWIP_IPV6=n
